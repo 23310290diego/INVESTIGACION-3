@@ -1,5 +1,5 @@
 # 1. Waterfall (Cascada)
-# ¿Qué?: Un modelo lineal donde cada fase debe completarse antes de pasar a la siguiente.
+# ¿Qué es ?: Un modelo lineal donde cada fase debe completarse antes de pasar a la siguiente.
 # ¿Para qué?: Para proyectos con requisitos muy claros y fijos que no cambiarán durante el desarrollo.
 # ¿Cómo?: Se sigue una secuencia rígida: Requisitos -> Análisis -> Diseño -> Codificación -> Pruebas -> Mantenimiento.
 
