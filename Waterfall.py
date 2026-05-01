@@ -4,15 +4,29 @@
 # ¿Cómo?: Se sigue una secuencia rígida: Requisitos -> Análisis -> Diseño -> Codificación -> Pruebas -> Mantenimiento.
 
 
-# PROYECTO: Calculadora de Impuestos Fija
-# Fase 1: Requisitos (No cambian: IVA es 16%)
-# Fase 2: Diseño (Función simple)
+# sistema completo desde el inicio
+# Idea: Todo se define antes → código final ya completo.
+class TaskManager:
+    def __init__(self):
+        self.tasks = []
 
-def calcular_total(precio):
-    # El código se escribe una sola vez al final del diseño
-    iva = 0.16
-    return precio * (1 + iva)
+    def add_task(self, task):
+        self.tasks.append({"task": task, "done": False})
 
-# Fase 3: Implementación
-print(f"Total: {calcular_total(100)}")
-# Si el cliente quiere cambiar el IVA, el proyecto debe reiniciarse legalmente.
+    def complete_task(self, index):
+        self.tasks[index]["done"] = True
+
+    def list_tasks(self):
+        for i, t in enumerate(self.tasks):
+            status = "✔" if t["done"] else "✘"
+            print(f"{i}: {t['task']} [{status}]")
+
+# Uso final ya completo
+tm = TaskManager()
+tm.add_task("Aprender Python")
+tm.add_task("Hacer proyecto")
+tm.complete_task(0)
+tm.list_tasks()
+# Todo está definido desde el inicio
+# No está preparado para cambios grandes
+# Ideal si ya se sabe exactamente lo que se quiere
